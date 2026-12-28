@@ -29,6 +29,6 @@ This repository holds the supporting analysis. The memo can be read without it.
  
 I first developed this analysis as a Master of Public Policy student at UC Berkeley's Goldman School of Public Policy, and later revised it as a writing sample. The views are my own and do not represent the school.
  
-**Use of AI:** I used Claude (Anthropic) and Perplexity as a research assistants. It helped me find sources and served as a brainstorm and ideation tool in accordance to the course's guidelines. I reviewed all the content and am responsible for any errors.
+**Use of AI:** I used Claude (Anthropic) and Perplexity as research assistants. It helped me find sources and served as a brainstorm and ideation tool in accordance to the course's guidelines. I reviewed all the content and am responsible for any errors.
 
  
